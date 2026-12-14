@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"D1, D2, D3, D5, D6",JE2835BWT,5,GW QSLMS2.HM-H8H9-XX52-1U1V,
+D4,JE2835AFR,1,JE2835AFR,
+"H1, H2",MountingHole_3.2mm_M3,2,MountingHole,
+J1,Pads_Dual_3x4,1,~,
+R1,1206,1,2.2Ω 0.25W,
